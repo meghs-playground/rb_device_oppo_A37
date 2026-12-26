@@ -1,0 +1,17 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_binary {
+    name: "android.hardware.vibrator@1.0-service.oppo_a37",
+    init_rc: ["android.hardware.vibrator@1.0-service.oppo_a37.rc"],
+    relative_install_path: "hw",
+    vendor: true,
+    srcs: ["Vibrator.cpp"],
+    shared_libs: [
+        "libbase",
+        "libhidlbase",
+        "libhidltransport",
+        "liblog",
+        "libutils",
+        "android.hardware.vibrator@1.0",
+    ],
+}

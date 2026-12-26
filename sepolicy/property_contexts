@@ -1,1 +1,5 @@
-persist.vendor.timeadjust           u:object_r:vendor_timekeep_prop:s0
+vendor.mesa.                u:object_r:vendor_mesa_prop:s0
+vendor.minigbm.             u:object_r:vendor_minigbm_prop:s0
+vendor.qcom.soc.msm_drm.    u:object_r:vendor_qcom_soc_prop:s0
+vendor.hwc.drm.             u:object_r:vendor_hwc_drm_prop:s0
+ro.iio.                     u:object_r:vendor_iio_prop:s0

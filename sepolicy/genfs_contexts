@@ -1,0 +1,3 @@
+genfscon sysfs /devices/platform/soc@0/4080000.remoteproc/remoteproc u:object_r:vendor_sysfs_remoteproc:s0
+genfscon sysfs /devices/platform/soc@0/a204000.remoteproc/remoteproc u:object_r:vendor_sysfs_remoteproc:s0
+genfscon sysfs /devices/platform/soc@0/78b8000.i2c/i2c-4/4-0038/backlight/lcd-backlight u:object_r:sysfs_leds:s0

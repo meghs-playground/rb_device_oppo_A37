@@ -1,0 +1,6 @@
+on init
+    write /config/usb_gadget/g1/UDC "none"
+    setprop sys.usb.controller "ci_hdrc.0"
+    write /sys/module/firmware_class/parameters/path /vendor/firmware
+    chown system system /sys/class/backlight/lcd-backlight/brightness
+    chmod 0664 /sys/class/backlight/lcd-backlight/brightness

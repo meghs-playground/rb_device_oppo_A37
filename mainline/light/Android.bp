@@ -1,0 +1,17 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_binary {
+    name: "android.hardware.light@2.0-service.oppo_a37",
+    init_rc: ["android.hardware.light@2.0-service.oppo_a37.rc"],
+    relative_install_path: "hw",
+    vendor: true,
+    srcs: ["Light.cpp"],
+    shared_libs: [
+        "libbase",
+        "libhidlbase",
+        "libhidltransport",
+        "liblog",
+        "libutils",
+        "android.hardware.light@2.0",
+    ],
+}

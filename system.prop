@@ -1,0 +1,11 @@
+# RIL (mainline QRTR QMI + AT channel)
+vendor.rild.libpath=/vendor/lib64/libmainline-ril.so
+vendor.rild.libargs=-d /dev/wwan0at0
+rild.libpath=/vendor/lib64/libmainline-ril.so
+rild.libargs=-d /dev/wwan0at0
+
+# IIO Sensors HAL names
+ro.iio.accel.lis3dh.name=LIS3DH Accelerometer
+ro.iio.magn.mmc3416x.name=MMC3416x Magnetometer
+ro.iio.illuminance.apds9921.name=APDS9921 Light Sensor
+ro.iio.prox.apds9921.name=APDS9921 Proximity Sensor

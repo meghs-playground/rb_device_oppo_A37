@@ -1,7 +1,7 @@
-allow vendor_init firmware_file:file { getattr open read };
-allow vendor_init proc:file write;
-allow vendor_init proc_dirty:file write;
-allow vendor_init proc_extra_free_kbytes:file write;
-allow vendor_init media_rw_data_file:file { getattr relabelfrom };
-allow vendor_init proc_dirty_ratio:file write;
-allow vendor_init firmware_file:dir search;
+set_prop(vendor_init, vendor_hwc_drm_prop)
+set_prop(vendor_init, vendor_iio_prop)
+set_prop(vendor_init, vendor_mesa_prop)
+set_prop(vendor_init, vendor_minigbm_prop)
+set_prop(vendor_init, vendor_qcom_soc_prop)
+allow vendor_init vendor_sysfs_remoteproc:file rw_file_perms;
+allow vendor_init tqftpserv_vendor_data_file:dir create_dir_perms;

@@ -1,0 +1,52 @@
+// SPDX-License-Identifier: Apache-2.0
+
+cc_library_shared {
+    name: "libaudiohalcm",
+    vendor: true,
+    cflags: [
+        "-DTINYALSA_NO_ADD_NEW_CTRLS",
+        "-DTINYALSA_NO_CTL_GET_ID",
+        "-DETC_PATH=\"/vendor/etc\"",
+        "-Wno-unused-parameter",
+        "-Wno-error",
+    ],
+    export_include_dirs: ["include"],
+    srcs: ["configmgr/audio_config.c"],
+    shared_libs: [
+        "libcutils",
+        "libutils",
+        "libdl",
+        "liblog",
+        "libhardware",
+        "libexpat",
+        "libtinyalsa",
+    ],
+}
+
+cc_library_shared {
+    name: "audio.primary.msm8916",
+    vendor: true,
+    relative_install_path: "hw",
+    cflags: [
+        "-DETC_PATH=\"/vendor/etc\"",
+        "-Wno-unused-parameter",
+        "-Wno-error",
+    ],
+    srcs: [
+        "audio/audio_hw.c",
+        "audio/q6voiced.c",
+    ],
+    local_include_dirs: ["include"],
+    header_libs: ["libhardware_headers"],
+    shared_libs: [
+        "libcutils",
+        "libutils",
+        "libdl",
+        "liblog",
+        "libhardware",
+        "libtinyalsa",
+        "libaudiohalcm",
+        "libaudioutils",
+        "libsysutils",
+    ],
+}

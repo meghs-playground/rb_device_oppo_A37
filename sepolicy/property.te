@@ -1,1 +1,5 @@
-type vendor_timekeep_prop, property_type;
+type vendor_mesa_prop, property_type;
+type vendor_minigbm_prop, property_type;
+type vendor_qcom_soc_prop, property_type;
+type vendor_hwc_drm_prop, property_type;
+type vendor_iio_prop, property_type;

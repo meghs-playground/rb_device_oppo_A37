@@ -1,0 +1,5 @@
+service vendor.bdaddr /vendor/bin/bdaddr auto
+    class core
+    user bluetooth
+    group bluetooth net_bt_admin net_admin
+    capabilities NET_ADMIN
